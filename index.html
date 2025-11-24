@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asalin 247 Bite - Delicious Halal Food</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2><i class="fas fa-utensils"></i> Asalin 247 Bite</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="pages/menu.html" class="nav-link">Menu</a></li>
+                <li class="nav-item"><a href="pages/customer-care.html" class="nav-link">Customer Care</a></li>
+                <li class="nav-item"><a href="pages/dashboard.html" class="nav-link">Admin</a></li>
+                <li class="nav-item"><a href="pages/cart.html" class="nav-link">
+                    <i class="fas fa-shopping-cart"></i> Cart 
+                    <span id="cart-count" class="cart-count">0</span>
+                </a></li>
+            </ul>
+            <div class="nav-icons">
+                <button id="theme-toggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-decoration hero-decoration-1"></div>
+            <div class="hero-decoration hero-decoration-2"></div>
+            <h1>Welcome to <span>Asalin 247 Bite</span></h1>
+            <p>Authentic Halal cuisine prepared with love and the finest ingredients</p>
+            <a href="pages/menu.html" class="btn">Order Now</a>
+        </div>
+    </section>
+
+    <!-- Special Offers Banner -->
+    <section class="special-offers">
+        <div class="container">
+            <div class="offer-content">
+                <h2>🎉 <span id="offer-text">Today's Special: 20% Off All Rice Dishes!</span></h2>
+                <p>Limited time offer - Order now and enjoy delicious halal cuisine at great prices!</p>
+                <a href="pages/menu.html" class="btn">Claim Offer</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <h2>About Asalin 247 Bite</h2>
+            <p>At Asalin 247 Bite, we bring you the authentic flavors of halal cuisine. Our chefs prepare delicious meals using traditional recipes and the freshest ingredients. We're committed to providing our customers with a memorable dining experience that respects dietary requirements and celebrates great taste.</p>
+            <!-- Chef Decoration Image -->
+            <img src="https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&h=200&q=80" alt="Chef 3" class="chef-decoration chef-3" style="position: absolute; top: 10%; right: 10%; width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent-color); box-shadow: var(--shadow); z-index: 100;">
+        </div>
+    </section>
+
+    <!-- Featured Dishes -->
+    <section class="featured">
+        <div class="container">
+            <h2>Featured Dishes</h2>
+            <!-- Chef Decoration Image -->
+            <img src="https://images.unsplash.com/photo-1599487341359-50ba4a183385?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&h=200&q=80" alt="Chef 4" class="chef-decoration chef-4" style="position: absolute; bottom: 10%; left: 10%; width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent-color); box-shadow: var(--shadow); z-index: 100;">
+            <div class="dishes-grid">
+                <div class="dish-card">
+                    <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Chicken Biryani">
+                    <h3>Chicken Biryani</h3>
+                    <p>Fragrant basmati rice cooked with tender chicken pieces and aromatic spices</p>
+                    <span class="price">$12.99</span>
+                </div>
+                <div class="dish-card">
+                    <img src="https://images.unsplash.com/photo-1593578557717-988b505a7de8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Beef Shawarma">
+                    <h3>Beef Shawarma</h3>
+                    <p>Marinated beef wrapped in warm pita bread with fresh vegetables and garlic sauce</p>
+                    <span class="price">$10.99</span>
+                </div>
+                <div class="dish-card">
+                    <img src="https://images.unsplash.com/photo-1599487341359-50ba4a183385?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Lamb Kabsa">
+                    <h3>Lamb Kabsa</h3>
+                    <p>Traditional Saudi lamb dish with fragrant rice and mixed vegetables</p>
+                    <span class="price">$15.99</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <!-- Chef Decoration Images -->
+        <img src="https://images.unsplash.com/photo-1582196011223-60944c1a09e1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&h=200&q=80" alt="Chef 1" class="chef-decoration chef-1">
+        <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&h=200&q=80" alt="Chef 2" class="chef-decoration chef-2">
+        
+        <div class="container">
+            <h2>What Our Customers Say</h2>
+            <!-- Customer of the Day -->
+            <div class="customer-of-day">
+                <h3>🌟 Customer of the Day</h3>
+                <div class="customer-card">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&h=100&q=80" alt="Customer of the Day" class="customer-photo">
+                    <div class="customer-info">
+                        <h4 id="customer-name">Mohammed Ali</h4>
+                        <p id="customer-review">"The best halal food in town! Their Lamb Kabsa is absolutely divine."
+                        <span class="customer-badge">50+ Orders</span></p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p>"The Chicken Biryani is the best I've ever had! Authentic flavors and generous portions."</p>
+                    <h4>- Ahmed Hassan</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Fast delivery and the food was still hot. Will definitely order again!"</p>
+                    <h4>- Fatima Ali</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Great customer service and delicious halal options. My family loves it!"</p>
+                    <h4>- Omar Khalid</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-utensils"></i> Asalin 247 Bite</h3>
+                    <p>Serving authentic halal cuisine with passion since 2020.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="pages/menu.html">Menu</a></li>
+                        <li><a href="pages/customer-care.html">Customer Care</a></li>
+                        <li><a href="pages/dashboard.html">Admin</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Food Street, City</p>
+                    <p><i class="fas fa-phone"></i> +1 (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> info@muslimbite.com</p>
+                </div>
+                <!-- Quick Order -->
+                <div class="footer-section">
+                    <h4>Quick Order</h4>
+                    <div class="quick-order">
+                        <button class="quick-item" onclick="alert('Chicken Biryani added to cart!')">
+                            <span>Chicken Biryani</span>
+                            <span class="price">$12.99</span>
+                        </button>
+                        <button class="quick-item" onclick="alert('Beef Shawarma added to cart!')">
+                            <span>Beef Shawarma</span>
+                            <span class="price">$10.99</span>
+                        </button>
+                        <button class="quick-item" onclick="alert('Chicken Kabsa added to cart!')">
+                            <span>Chicken Kabsa</span>
+                            <span class="price">$14.99</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Asalin 247 Bite. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
